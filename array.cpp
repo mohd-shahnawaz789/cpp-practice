@@ -67,20 +67,20 @@ int main()
     //     cout << endl;
     // }
 
-    int x,y;
-    for(x=1;x<=5;x++)
-    {
-        for(y=1;y<=5-x;y++)
-        {
-            cout<<" ";
+    // int x,y;
+    // for(x=1;x<=5;x++)
+    // {
+    //     for(y=1;y<=5-x;y++)
+    //     {
+    //         cout<<" ";
 
-        }
-        for(y=1;y<=x;y++)
-        {
-            cout<<" *";
-        }
-        cout<<endl;
-    }
+    //     }
+    //     for(y=1;y<=x;y++)
+    //     {
+    //         cout<<" *";
+    //     }
+    //     cout<<endl;
+    // }
 
     // int x,y;
     // for(x=1;x<=5;x++)
@@ -100,7 +100,17 @@ int main()
     //     cout<<endl;
     // }
 
+    int A[5]={10,3,5,2,5};
+    int x;
+    for (x=0;x<5;x++)
+    {
+        cin>>A[x];
 
+    }
+    for(x=0;x<5;x++)
+    {
+        cout<<A[x];
+    }
 
 
 
