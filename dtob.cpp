@@ -1,14 +1,12 @@
 #include <bits/stdc++.h>
 using namespace std;
-int main(){
-int n;
+
+    int n ,ans=0;
 cin>>n;
-int ans=0;
 while(n!=0)
 {
-    ans =bit*pow(10,i)+ans;
-   n=n>>1
-   i++;
+    int digit = n%10;
+    ans=ans*10+digit;
+    n=n/10;
 }
-cout<<"ans is: "<<ans;
-}
+cout<<"Reversed number is : "<<ans;
